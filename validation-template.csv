@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,Synthetic input: SYN-1 value='40' threshold=50; see test-log.txt
+T02,Missing or empty input,FAULT,FAULT,PASS,Synthetic input: SYN-2 value='' threshold=50; see test-log.txt
+T03,Constraint violation,NORMAL; FAULT,NORMAL; FAULT,PASS,Synthetic input: SYN-3 value='40' threshold=50 + SYN-3 value='40' threshold=50; see test-log.txt

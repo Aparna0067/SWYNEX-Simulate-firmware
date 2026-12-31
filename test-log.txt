@@ -1,0 +1,8 @@
+PASS | Normal reading | expected ['NORMAL'] | observed ['NORMAL']
+PASS | Above threshold | expected ['ALERT'] | observed ['ALERT']
+PASS | Equal to threshold | expected ['NORMAL'] | observed ['NORMAL']
+PASS | Missing value | expected ['FAULT'] | observed ['FAULT']
+PASS | Non-numeric value | expected ['FAULT'] | observed ['FAULT']
+PASS | Duplicate sample_id | expected ['NORMAL', 'FAULT'] | observed ['NORMAL', 'FAULT']
+PASS | Empty input | expected [] | observed []
+7/7 passed
